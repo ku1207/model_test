@@ -15,7 +15,7 @@ async function callAnthropic(prompt: string): Promise<LlmSuccessResult> {
     },
     body: JSON.stringify({
       model: ANTHROPIC_MODEL,
-      max_tokens: 1024,
+      max_tokens: 5000,
       messages: [
         { role: "user", content: prompt },
       ],
